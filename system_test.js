@@ -1,0 +1,1 @@
+console.log("MedTech Labsystem : Ready for Development!");
